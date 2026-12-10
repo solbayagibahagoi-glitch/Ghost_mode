@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "name": "Ghost Mode",
+  "description": "Privacy plugins for exteraGram",
+  "author": "Dias",
+  "homepage": "https://github.com/solbayagibahagoi-glitch/Ghost_mode",
+  "plugins": [
+    {
+      "id": "ghost_mode",
+      "name": "Ghost Mode",
+      "description": "Privacy control for exteraGram",
+      "author": "Dias",
+      "version": "1.0.0",
+      "icon": "exteraPlugins/1",
+      "app_version": ">=12.5.1",
+      "sdk_version": ">=1.4.4.3",
+      "category": ["privacy", "tools"],
+      "file": "plugins/ghost_mode/ghost_mode.plugin",
+      "sha256": "6657c67259be006a872454fe12a23d34b8f5b48ae6703b6b830a68e22390957f",
+      "size": 2508,
+      "updated_at": "2026-12-10T13:00:00Z"
+    }
+  ]
+}
